@@ -1,0 +1,65 @@
+{
+  "disciple": [
+    {
+      "name": "Test Disciple",
+      "type": "Disciple",
+      "color": "neutral",
+      "cost": 3,
+      "effect1": "{Damage 2}{Blessing 1}",
+      "effect1text": "",
+      "effect2": "",
+      "effect2text": "",
+      "copies": 1,
+      "set": "Base",
+      "card_type": "disciple"
+    }
+  ],
+  "starters": [
+    {
+      "name": "Prayer",
+      "type": "Starter",
+      "color": "neutral",
+      "cost": 0,
+      "effect1": "{Blessing 1}",
+      "effect1text": "",
+      "effect2": "",
+      "effect2text": "",
+      "copies": 7,
+      "set": "Base",
+      "card_type": "starter"
+    },
+    {
+      "name": "Strike",
+      "type": "Starter",
+      "color": "neutral",
+      "cost": 0,
+      "effect1": "{Damage 1}",
+      "effect1text": "",
+      "effect2": "",
+      "effect2text": "",
+      "copies": 3,
+      "set": "Base",
+      "card_type": "starter"
+    }
+  ],
+  "attire": [],
+  "monsters": [
+    {
+      "name": "Giant Rat",
+      "type": "Monster",
+      "color": "neutral",
+      "cost": 2,
+      "effect1": "{Blessing 2}",
+      "effect1text": "",
+      "effect2": "",
+      "effect2text": "",
+      "copies": 1,
+      "set": "Base",
+      "card_type": "monster"
+    }
+  ],
+  "events": [],
+  "consumables": [],
+  "altars": []
+}
+
