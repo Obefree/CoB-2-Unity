@@ -1,3 +1,42 @@
+using CoB.Core;
+using UnityEngine;
+
+namespace CoB.Runtime
+{
+    public sealed class GameBootstrap : MonoBehaviour
+    {
+        [Header("Data")]
+        public string CardsJsonPath = "Data/unified_cards_sample.json";
+
+        [Header("Demo")]
+        public uint Seed = 123;
+
+        private GameEngine _engine;
+
+        private void Start()
+        {
+            var db = UnifiedCardsLoader.LoadFromStreamingAssets(CardsJsonPath);
+
+            var cfg = new GameConfig
+            {
+                Player1Id = "p1",
+                Player2Id = "p2",
+                FirstPlayerId = "p1",
+                StartingHp = 50,
+                EventsToShuffleIntoMarket = 0,
+            };
+
+            _engine = new GameEngine(db, cfg, Seed);
+            _engine.OnLog = (s) => Debug.Log($"[CoB] {s}");
+
+            _engine.NewGame();
+            _engine.StartTurn();
+            _engine.PlayFirstFromHand();
+            _engine.EndTurn();
+        }
+    }
+}
+
 using System;
 using UnityEngine;
 

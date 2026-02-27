@@ -1,4 +1,96 @@
 {
+  "starters": [
+    {
+      "name": "Prayer",
+      "type": "Starter",
+      "color": "neutral",
+      "cost": 0,
+      "effect1": "{Blessing 1}",
+      "effect1text": "",
+      "effect2": "",
+      "effect2text": "",
+      "copies": 7,
+      "set": "Base",
+      "card_type": "starter"
+    },
+    {
+      "name": "Strike",
+      "type": "Starter",
+      "color": "neutral",
+      "cost": 0,
+      "effect1": "{Damage 1}",
+      "effect1text": "",
+      "effect2": "",
+      "effect2text": "",
+      "copies": 3,
+      "set": "Base",
+      "card_type": "starter"
+    }
+  ],
+  "disciple": [
+    {
+      "name": "Crimson Laceratrix",
+      "type": "Disciple",
+      "color": "red",
+      "cost": 3,
+      "effect1": "{Damage 2}",
+      "effect1text": "",
+      "effect2": "{Blessing 1}",
+      "effect2text": "",
+      "copies": 1,
+      "set": "Base",
+      "card_type": "disciple"
+    }
+  ],
+  "attire": [
+    {
+      "name": "Saint’s Shield",
+      "type": "Attire",
+      "color": "white",
+      "cost": 4,
+      "effect1": "{Heal 1}",
+      "effect1text": "",
+      "effect2": "",
+      "effect2text": "",
+      "copies": 1,
+      "set": "Base",
+      "card_type": "attire"
+    }
+  ],
+  "events": [
+    {
+      "name": "Ashen Covenant",
+      "type": "Event",
+      "color": "neutral",
+      "cost": 0,
+      "effect1": "{Draw 1}",
+      "effect1text": "",
+      "effect2": "",
+      "effect2text": "",
+      "copies": 1,
+      "set": "Base",
+      "card_type": "events"
+    }
+  ],
+  "consumables": [],
+  "monsters": [
+    {
+      "name": "Giant Rat",
+      "type": "Monster",
+      "color": "neutral",
+      "cost": 1,
+      "effect1": "{Blessing 1}",
+      "effect1text": "",
+      "effect2": "",
+      "effect2text": "",
+      "copies": 1,
+      "set": "Base",
+      "card_type": "monsters"
+    }
+  ]
+}
+
+{
   "disciple": [
     {
       "name": "Test Disciple",
